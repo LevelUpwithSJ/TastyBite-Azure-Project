@@ -1,4 +1,4 @@
-# Episode 9 – Monitor TastyBite Using Application Insights
+# Episode 9 – Monitor TastyBite Using Application Insights 
 
 ## Objective
 

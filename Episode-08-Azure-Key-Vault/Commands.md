@@ -1,4 +1,4 @@
-# Episode 8 – Secure TastyBite Secrets Using Azure Key Vault
+# Episode 8 – Secure TastyBite Secrets Using Azure Key Vault 
 
 ## Objective
 

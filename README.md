@@ -1,4 +1,4 @@
-# TastyBite – Azure Infrastructure Project
+# TastyBite – Azure Infrastructure Project 
 
 A hands-on Azure Infrastructure project that demonstrates how to build, deploy, secure, and monitor a real-world web application using Microsoft Azure.
 
@@ -54,7 +54,6 @@ The project follows this implementation journey:
 
 ## Repository Structure
 
-``` id="v8q2jm"
 TastyBite-Azure-Project/
 │
 ├── Episode-01-Meet-TastyBite/
@@ -112,7 +111,7 @@ This project is useful for:
 
 Follow the complete TastyBite Azure project series:
 
-**YouTube Playlist:** [Add your YouTube playlist link here]
+**YouTube Playlist:** https://www.youtube.com/@LevelUpWith_SJ 
 
 ## Important Note
 

@@ -1,4 +1,4 @@
-# Episode 03 – Building TastyBite Application
+# Episode 03 – Building TastyBite Application 
 
 ## Objective
 

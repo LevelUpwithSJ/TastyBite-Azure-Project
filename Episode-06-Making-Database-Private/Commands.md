@@ -1,6 +1,6 @@
 # Episode 6 – Making TastyBite's Database Private
 
-## Objective
+## Objective 
 
 Secure the connection between the TastyBite App Service and Azure SQL Database using private networking.
 

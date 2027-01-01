@@ -1,5 +1,5 @@
 # Episode 04 – Hosting TastyBite on Azure
-
+ 
 ## Objective
 
 Deploy the locally developed TastyBite application to Azure App Service.

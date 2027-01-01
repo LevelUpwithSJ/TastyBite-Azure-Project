@@ -1,4 +1,4 @@
-# Episode 02 – How Website Works
+# Episode 02 – How Website Works 
 
 In this episode, we understand how a website works behind the scenes.
 
